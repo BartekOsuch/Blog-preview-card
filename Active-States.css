@@ -1,0 +1,67 @@
+body
+{
+    background-color: hsl(47, 88%, 63%);
+}
+/* Reset marginesów, żeby strona idealnie przylegała do krawędzi */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: hsl(47, 88%, 63%);
+    font-family: sans-serif;
+}
+
+/* Kontener, który centruje ramkę na środku całego ekranu */
+.main-container {
+    display: flex;
+    justify-content: center; /* Centrowanie w poziomie */
+    align-items: center;     /* Centrowanie w pionie */
+    min-height: 100vh;       /* 100% wysokości okna przeglądarki */
+}
+
+/* Twoja główna ramka */
+.ramka-srodek {
+    border: 3px solid black;
+    border-radius: 15px;      /* Zaokrąglone rogi */
+    background-color: white;  /* Białe tło wewnątrz ramki */
+    padding: 15px;            /* Odstęp zawartości od brzegów ramki */
+    
+    /* Szerokość ramki */
+    width: 80%;               /* Na małych ekranach zajmie 90% szerokości */
+    max-width: 450px;         /* Na dużych ekranach nie rozciągnie się bardziej niż na 450px */
+    
+    /* Cień pod ramką (opcjonalnie, dla lepszego wyglądu) */
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2); 
+    ;
+}
+.Learning
+{
+    font-size: 18px;
+    padding: 5px;
+    background-color:hsl(47, 88%, 63%);
+    margin-right: 295px;
+    border-radius: 10px;
+}
+.foundations
+{
+    font-size: 24px;
+    color: hsl(47, 88%, 63%);
+}
+.footer
+{
+    transform: scale(0.5);
+    margin-left: -130px;
+}
+.photo {
+    transform: scale(0.5);
+    margin-left: -130px;
+}
+.greg
+{
+    font-size: 32px;
+    margin-top: -15px;
+    
+}
